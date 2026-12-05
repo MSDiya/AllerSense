@@ -1,19 +1,36 @@
+
+
 import streamlit as st
+
+st.set_page_config(
+    page_title="AllerSense",
+    page_icon="🥗",
+    layout="centered"
+)
 
 st.title("🥗 Welcome to AllerSense!")
 
-st.subheader("AI-Powered Food Allergen Detection")
+st.header("Your Personal Food Safety Assistant")
 
 st.write(
-    "Your personal assistant for identifying "
-    "potential food allergens."
+    "AllerSense helps users identify potential "
+    "food allergens through AI-powered food analysis."
 )
 
-st.success("Streamlit is working successfully!")
+st.markdown("---")
 
-st.info("Member 3 - Application, Cloud and Visualization")
+st.subheader("What can you do with AllerSense?")
 
-name = st.text_input("Enter your name")
+st.write("👤 Create your personal allergy profile")
+st.write("📷 Upload food images for scanning")
+st.write("🔍 Identify potential allergens")
+st.write("📋 Review your previous scans")
 
-if name:
-    st.write(f"Hello, {name}! Welcome to AllerSense.")
+st.info(
+    "Navigate through the sidebar to explore "
+    "the different sections of AllerSense."
+)
+
+st.markdown("---")
+
+st.caption("AllerSense | Member 3 - Application, Cloud and Visualization")
